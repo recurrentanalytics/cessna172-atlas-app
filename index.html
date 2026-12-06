@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <title>Cessna 172S — Anatomy of an Aircraft</title>
+  <script type="module" crossorigin src="./assets/index-CNCVZo5A.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ClNbfAil.css">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <button id="btn-menu" class="ghost-btn" title="Sections" aria-label="Sections">☰</button>
+      <div class="brand">
+        <span class="brand-mark">C172S</span>
+        <span class="brand-title">Anatomy of an Aircraft</span>
+        <span class="brand-sub">Interactive technical atlas · Cessna 172S Skyhawk</span>
+      </div>
+      <div id="section-title" class="section-title"></div>
+      <div class="top-actions">
+        <button id="btn-legend" class="ghost-btn" title="Data confidence legend">Legend</button>
+        <button id="btn-search" class="ghost-btn" title="Search components (/)">Search <kbd>/</kbd></button>
+      </div>
+    </header>
+    <nav id="nav"></nav>
+    <main id="stage">
+      <div id="viewport"></div>
+      <div id="labels"></div>
+      <div id="overlay"></div>
+      <div id="toolbar"></div>
+      <div id="hud"></div>
+    </main>
+    <aside id="side"></aside>
+  </div>
+  <div id="modal-root"></div>
+</body>
+</html>
